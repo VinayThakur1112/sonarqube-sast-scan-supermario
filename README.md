@@ -4,3 +4,4 @@ Infinite Mario in HTML5 JavaScript - using Canvas and Audio elements
 
 
 
+# sonarqube-sast-scan-supermario
